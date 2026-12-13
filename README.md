@@ -1,48 +1,16 @@
-# Hi there! 👋 I'm Nurfauzan Gymnastiar
+# Hi, I'm Nurfauzan Gymnastiar 👋
 
-## 🚀 About Me
-I'm passionate about building modern web applications with cutting-edge technologies.  
-I love creating beautiful, responsive, and user-friendly interfaces.
+4th-year Computer Science student interested in **UI/UX Design**, **Digital Graphics**, and **Web Development**.
 
----
-
-## 💻 Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php" />
+### 🛠️ Tech Stack & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,vue,nodejs,tailwind,figma,git,mysql" />
 </p>
 
----
+### 📂 Projects
+- **[Raise Production Website](https://raise-production.vercel.app)** — A responsive photography service website featuring a portfolio showcase, pricing packages, and WhatsApp integration. *(Vue 3, Vite, Tailwind CSS, Vue Router)*
+- **[Mele-Laundry](https://website-mele-laundry.vercel.app/)** — A web application for a laundry service.
 
-## 🛠️ Frameworks & Libraries
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nodejs,express,tailwind,dart" />
-</p>
-
----
-
-## 🔧 Development Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,webstorm,docker,postman,figma" />
-</p>
-
----
-
-## 🗄️ Databases & Cloud
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,aws" />
-</p>
-
-## 🌟 Featured Projects
-
-### 🎯 Raise Production Website
-🔗 https://raise-production.vercel.app  
-
-A modern photography service website built with Vue.js, featuring:
-- 📸 Portfolio showcase
-- 💰 Pricing packages
-- 📝 WhatsApp contact integration
-- 🎨 Responsive design with Tailwind CSS
-
-**Tech Stack:** Vue 3, Vite, Tailwind CSS, Vue Router
-
----
+### 📫 Get in Touch
+- LinkedIn: [Nurfauzan Gymnastiar](https://linkedin.com/in/nurfauzangymnastiar)
+- Instagram: [@meyourfavv](https://instagram.com/meyourfavv)
